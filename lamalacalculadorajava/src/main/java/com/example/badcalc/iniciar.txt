@@ -1,0 +1,6 @@
+cd C:\Users\danna\Downloads\java\lamalacalculadorajava>
+
+mvn clean verify sonar:sonar -Dsonar.projectKey=ejercicio2ja -Dsonar.projectName=ejercicio2ja -Dsonar.host.url=http://localhost:9000 -Dsonar.login=sqp_d4b2173599591d0ab79a7121a85ab3298a30d13b
+
+
+cambiar la clave en poxml 

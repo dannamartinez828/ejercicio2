@@ -1,0 +1,6 @@
+projectKey=ejercicio2ja
+serverUrl=http://localhost:9000
+serverVersion=25.11.0.114957
+dashboardUrl=http://localhost:9000/dashboard?id=ejercicio2ja
+ceTaskId=199e93cf-cedc-40a2-bff2-c937a1a43abc
+ceTaskUrl=http://localhost:9000/api/ce/task?id=199e93cf-cedc-40a2-bff2-c937a1a43abc
